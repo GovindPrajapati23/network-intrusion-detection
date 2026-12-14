@@ -5,6 +5,11 @@ This project is a Machine Learning-based Intrusion Detection System (IDS) design
 
 ##[Streamlit Dashboard](dashboard_screenshot.png)
 
+### Live Packet Capture Output
+✅ BENIGN | 172.27.194.223 -> 4.150.223.107 | 54 bytes
+✅ BENIGN | 172.27.194.223 -> 4.150.223.107 | 78 bytes
+🚨 ALERT: DoS Hulk
+
 ## 📊 Dataset
 The model is trained on the **CIC-IDS2017 dataset** (Canadian Institute for Cybersecurity). It contains over **2.8 million network records** across 15 classes (BENIGN, DDoS, PortScan, Brute Force, Web Attacks, Botnet, etc.).
 
