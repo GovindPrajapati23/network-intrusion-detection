@@ -3,6 +3,8 @@
 ## 📌 Overview
 This project is a Machine Learning-based Intrusion Detection System (IDS) designed to detect malicious network traffic. Traditional signature-based IDSs fail against novel attacks; this system uses multiple ML models to detect 15 different cyberattacks based on network flow features.
 
+##[Streamlit Dashboard](dashboard_screenshot.png)
+
 ## 📊 Dataset
 The model is trained on the **CIC-IDS2017 dataset** (Canadian Institute for Cybersecurity). It contains over **2.8 million network records** across 15 classes (BENIGN, DDoS, PortScan, Brute Force, Web Attacks, Botnet, etc.).
 
